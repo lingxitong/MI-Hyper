@@ -1,0 +1,17 @@
+{
+  "task_id": "TCGA_ESCA/molecular_subtype_selected",
+  "context": "Histopathology of esophagus. Predict source-selected molecular subtype.",
+  "class_prompts": [
+    "Chromosomal-instability class. esophagus histopathology.",
+    "ESCC. esophagus histopathology."
+  ],
+  "classes": [
+    "CIN",
+    "ESCC"
+  ],
+  "condition": "canonical",
+  "morphology_available": [
+    false,
+    false
+  ]
+}
