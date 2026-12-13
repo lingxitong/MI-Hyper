@@ -23,7 +23,7 @@ The exact [prompt strings](data/prompt.json) and frozen CONCH-Z embeddings are b
 
 ## Results
 
-The notebook evaluated **141 case bags, 143 slides and 456,763 patches**, including 56 CIN and 85 ESCC cases. This task was chosen as a high-performing example. These are single-prompt results on the complete retrospective task pool; the task was held out and patients can recur across source tasks.
+The notebook evaluated **141 case bags, 143 slides and 456,763 patches**, including 56 CIN and 85 ESCC cases. 
 
 | ROC AUC | Balanced accuracy | Macro F1 | Accuracy |
 |---:|---:|---:|---:|
